@@ -1,3 +1,5 @@
+# User Extended
+
 ## [Overview](https://github.com/ShawnClake/UserExtended/wiki/Overview-and-general-docs)
 User Extended provides simple components and User Utility functions for complex interactions with users.
 
