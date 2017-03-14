@@ -13,6 +13,13 @@ Modules consist of:
 * Overridden functions: injectComponents(), injectNavigation(), injectLang(), initialize()
 * Extensible functions. While the functions and meta data above are required, extensible functions are entirely up to the module author and can be non existent.
 
+### How do I create a Module?
+Please use the scaffolding command shipped with UE:
+
+`php artisan create:uemodule author.pluginName`
+
+author.pluginName is the plugin you wish to create a module for.
+
 ### What are modules for?
 Modules allow plugin authors to form a strict contract for what they would like other plugin authors to be able to manipulate and access with their plugin when it comes to User functions.
 
