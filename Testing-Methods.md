@@ -17,6 +17,7 @@ Follow the steps in order.
 ### Components
 * Test search results
 * Test profile pages
+* Test random user list
 
 ### Backend
 * Test loading the Role Manager
