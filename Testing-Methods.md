@@ -22,6 +22,7 @@ Follow the steps in order.
 ### Backend
 * Test loading the Role Manager
 * Test editing a group
+* Test UserExtended Settings Page
 
 ## The following is preformed to test filling UE tables for the first time
 
