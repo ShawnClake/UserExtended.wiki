@@ -17,7 +17,7 @@
 
 ### Artisan
 - [ ] Create an arbitrary plugin `php artisan create:plugin test.tests`
-- [ ] Test scaffolding `php artisan create:uemodule test.tests` Expected: Create's a templated Moudle.php file for the test.tests plugin
+- [ ] Test scaffolding `php artisan create:uemodule test.tests` Expected: Create's a templated Module.php file for the test.tests plugin
 
 ## The following is preformed with empty UE tables to see if it breaks
 
