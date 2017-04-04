@@ -17,7 +17,7 @@
 
 ### Artisan
 - [ ] Create an arbitrary plugin `php artisan create:plugin test.tests`
-- [ ] Test scaffolding `php artisan create:module test.tests` Expected: Create's a templated Moudle.php file for the test.tests plugin
+- [ ] Test scaffolding `php artisan create:uemodule test.tests` Expected: Create's a templated Moudle.php file for the test.tests plugin
 
 ## The following is preformed with empty UE tables to see if it breaks
 
@@ -77,4 +77,4 @@
 - [x] Shawn Clake
 - [x] Quinn Bast
 
-_Testing version 0.2_
+_Testing version 0.21_
