@@ -9,11 +9,11 @@
 ## The following tests migrations and console
 
 ### Fresh Install
-- [ ] Remove all users from the users table
-- [ ] Remove all entries in users_groups and user_groups
-- [ ] Run `php artisan plugin:refresh clake.userextended`
-- [ ] Check whether user_groups tbl has been seeded
-- [ ] Check whether fields tbl has been seeded
+- [x] Remove all users from the users table
+- [x] Remove all entries in users_groups and user_groups
+- [x] Run `php artisan plugin:refresh clake.userextended`
+- [x] Check whether user_groups tbl has been seeded
+- [x] Check whether fields tbl has been seeded
 
 ### Artisan
 - [ ] Create an arbitrary plugin `php artisan create:plugin test.tests`
