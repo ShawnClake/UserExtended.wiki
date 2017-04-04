@@ -38,6 +38,7 @@
 - [ ] Test registering a single user, logging in, updating their settings, and logging out
 - [ ] Does system log track events such as user login, logout, and account updates?
 - [ ] Test viewing their profile and leaving a comment on their own profile. Do relative timestamps work?
+- [ ] Try switching the User Template option to "Custom/Social" and view a profile to confirm templates work.
 
 ### Backend
 - [ ] Test creating 1 role in RoleManager and assigning it to many different groups as well as editing it.
