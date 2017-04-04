@@ -36,6 +36,7 @@
 
 ### Components
 - [ ] Test registering a single user, logging in, updating their settings, and logging out
+- [ ] Does system log track events such as user login, logout, and account updates?
 - [ ] Test viewing their profile and leaving a comment on their own profile. Do relative timestamps work?
 
 ### Backend
@@ -52,6 +53,7 @@
 - [ ] Do settings follow their validations and throw a correct error if they're wrong?
 - [ ] Do avatars show up on frontend pages or the default avatar if the user doesn't have an avatar?
 - [ ] Try visiting each users profile as other users. Try adding users as friends and then leaving comments on other users profiles. Are the timestamps correct?
+- [ ] Does system log track events such as freind requests, accepts, declines, and blocking a user?
 - [ ] Are relative timestamps working?
 - [ ] Try deleting friends
 - [ ] Try displaying user lists and friend requests
@@ -64,7 +66,6 @@
 - [ ] Test Drag and Drops for all 4 sections in the Role Manager
 - [ ] Test editing all 6 created fields. Change codes, descriptions, names, checkboxes, validations
 - [ ] Test deleting fields.
-- [ ] Does system log track events such as user login, logout, account updates, friend requests, deletes, and blocks?
 
 ### Status
 #### UserExtended Core v2.1.00 - Testing Complete
