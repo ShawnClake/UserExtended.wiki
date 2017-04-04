@@ -64,7 +64,7 @@
 - [ ] Test Drag and Drops for all 4 sections in the Role Manager
 - [ ] Test editing all 6 created fields. Change codes, descriptions, names, checkboxes, validations
 - [ ] Test deleting fields.
-- [ ] Does logging track events such as user login, logout, account updates, friend requests, deletes, and blocks?
+- [ ] Does system log track events such as user login, logout, account updates, friend requests, deletes, and blocks?
 
 ### Status
 #### UserExtended Core v2.1.00 - Testing Complete
