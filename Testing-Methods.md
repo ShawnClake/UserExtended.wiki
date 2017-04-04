@@ -53,18 +53,18 @@
 - [x] Register an additional 3 users. Try logging in, logging out, and updating. Does the users table show the settings and properties correctly?
 - [x] Do settings follow their validations and throw a correct error if they're wrong?
 - [x] Do avatars show up on frontend pages or the default avatar if the user doesn't have an avatar?
-- [ ] Try visiting each users profile as other users. Try adding users as friends and then leaving comments on other users profiles. Are the timestamps correct?
-- [ ] Does system log track events such as freind requests, accepts, declines, and blocking a user?
-- [ ] Are relative timestamps working?
-- [ ] Try deleting friends
-- [ ] Try displaying user lists and friend requests
+- [x] Try visiting each users profile as other users. Try adding users as friends and then leaving comments on other users profiles. Are the timestamps correct?
+- [x] Does system log track events such as freind requests, accepts, declines, and blocking a user?
+- [x] Are relative timestamps working?
+- [x] Try deleting friends
+- [x] Try displaying user lists and friend requests
 
 ### Backend
-- [ ] Create many roles
-- [ ] Try assigning users to groups and unassigning them from groups.
-- [ ] Assign the new roles to groups.
-- [ ] Assign users to those new roles and then remove users from the group. Does it break or are they removed from the role as well?
-- [ ] Test Drag and Drops for all 4 sections in the Role Manager
+- [x] Create many roles
+- [x] Try assigning users to groups and unassigning them from groups.
+- [x] Assign the new roles to groups.
+- [x] Assign users to those new roles and then remove users from the group. Does it break or are they removed from the role as well?
+- [x] Test Drag and Drops for all 4 sections in the Role Manager
 - [ ] Test editing all 6 created fields. Change codes, descriptions, names, checkboxes, validations
 - [ ] Test deleting fields.
 
