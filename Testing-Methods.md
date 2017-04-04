@@ -22,37 +22,37 @@
 ## The following is preformed with empty UE tables to see if it breaks
 
 ### Components
-- [ ] Test search results
-- [ ] Test profile pages
-- [ ] Test random user list
+- [x] Test search results
+- [x] Test profile pages
+- [x] Test random user list
 
 ### Backend
-- [ ] Test loading the Role Manager
-- [ ] Test editing a group
-- [ ] Test UserExtended Settings Page
-- [ ] Test loading the Fields Manager
+- [x] Test loading the Role Manager
+- [x] Test editing a group
+- [x] Test UserExtended Settings Page
+- [x] Test loading the Fields Manager
 
 ## The following is preformed to test filling UE tables for the first time
 
 ### Components
-- [ ] Test registering a single user, logging in, updating their settings, and logging out
-- [ ] Does system log track events such as user login, logout, and account updates?
-- [ ] Test viewing their profile and leaving a comment on their own profile. Do relative timestamps work?
-- [ ] Try switching the User Template option to "Custom/Social" and view a profile to confirm templates work.
+- [x] Test registering a single user, logging in, updating their settings, and logging out
+- [x] Does system log track events such as user login, logout, and account updates?
+- [x] Test viewing their profile and leaving a comment on their own profile. Do relative timestamps work?
+- [x] Try switching the User Template option to "Custom/Social" and view a profile to confirm templates work.
 
 ### Backend
-- [ ] Test creating 1 role in RoleManager and assigning it to many different groups as well as editing it.
-- [ ] Test creating 1 additional group and editing it
-- [ ] Test creating a field with no validation
-- [ ] Test creating a field with all types of validation
-- [ ] Test creating 4 realistic fields: Address, Phone Number, Pin Code, Credit Card #
+- [x] Test creating 1 role in RoleManager and assigning it to many different groups as well as editing it.
+- [x] Test creating 1 additional group and editing it
+- [x] Test creating a field with no validation
+- [x] Test creating a field with all types of validation
+- [x] Test creating 4 realistic fields: Address, Phone Number, Pin Code, Credit Card #
 
 ## The following is preformed to test interactions between tables and different rows in tables
 
 ### Components
-- [ ] Register an additional 3 users. Try logging in, logging out, and updating. Does the users table show the settings and properties correctly?
-- [ ] Do settings follow their validations and throw a correct error if they're wrong?
-- [ ] Do avatars show up on frontend pages or the default avatar if the user doesn't have an avatar?
+- [x] Register an additional 3 users. Try logging in, logging out, and updating. Does the users table show the settings and properties correctly?
+- [x] Do settings follow their validations and throw a correct error if they're wrong?
+- [x] Do avatars show up on frontend pages or the default avatar if the user doesn't have an avatar?
 - [ ] Try visiting each users profile as other users. Try adding users as friends and then leaving comments on other users profiles. Are the timestamps correct?
 - [ ] Does system log track events such as freind requests, accepts, declines, and blocking a user?
 - [ ] Are relative timestamps working?
