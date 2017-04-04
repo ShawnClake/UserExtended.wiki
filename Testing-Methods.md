@@ -65,8 +65,8 @@
 - [x] Assign the new roles to groups.
 - [x] Assign users to those new roles and then remove users from the group. Does it break or are they removed from the role as well?
 - [x] Test Drag and Drops for all 4 sections in the Role Manager
-- [ ] Test editing all 6 created fields. Change codes, descriptions, names, checkboxes, validations
-- [ ] Test deleting fields.
+- [x] Test editing all 6 created fields. Change codes, descriptions, names, checkboxes, validations
+- [x] Test deleting fields.
 
 ### Status
 #### UserExtended Core v2.1.00 - Testing Complete
