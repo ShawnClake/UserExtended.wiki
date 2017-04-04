@@ -71,4 +71,8 @@
 - [ ] Shawn Clake
 - [ ] Quinn Bast
 
+#### UserExtended Core v2.0.00 - Testing Complete
+- [x] Shawn Clake
+- [x] Quinn Bast
+
 _Testing version 0.2_
